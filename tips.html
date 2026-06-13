@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+TimeMaster | Рекомендации
+</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#fff0f5;
+color:#444;
+}
+
+header{
+background:#ffb6d9;
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:white;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:10px;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#ff4fa0;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:30px auto;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:0 3px 12px rgba(0,0,0,0.1);
+margin-bottom:25px;
+}
+
+.card h1,
+.card h2{
+color:#ff4fa0;
+margin-bottom:15px;
+}
+
+.cards{
+display:flex;
+gap:20px;
+overflow-x:auto;
+padding-bottom:10px;
+}
+
+.method-card{
+min-width:320px;
+background:#ffe4ef;
+padding:20px;
+border-radius:20px;
+
+opacity:0;
+transform:translateY(50px);
+transition:1s;
+}
+
+.method-card.show{
+opacity:1;
+transform:translateY(0);
+}
+
+.method-card h3{
+color:#ff4fa0;
+margin-bottom:10px;
+}
+
+.quote{
+background:#ffe4ef;
+padding:20px;
+border-radius:15px;
+font-style:italic;
+margin-top:15px;
+}
+
+.resource{
+background:#fff7fa;
+padding:15px;
+border-radius:15px;
+margin-top:10px;
+}
+
+footer{
+background:#ffb6d9;
+padding:20px;
+text-align:center;
+color:white;
+margin-top:40px;
+}
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+text-align:center;
+}
+
+.cards{
+flex-direction:column;
+}
+
+.method-card{
+min-width:100%;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+TimeMaster
+</div>
+
+<nav>
+
+<a href="index.html">Главная</a>
+
+<a href="planner.html">Планировщик</a>
+
+<a href="calculator.html">Продуктивность</a>
+
+<a href="pomodoro.html">Pomodoro</a>
+
+<a href="tips.html">Рекомендации</a>
+
+<a href="contact.html">Контакты</a>
+
+</nav>
+
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h1>
+Рекомендации по тайм-менеджменту
+</h1>
+
+<p>
+
+В данном разделе представлены популярные методики управления временем,
+полезные материалы для саморазвития и современные цифровые сервисы,
+которые помогают повысить продуктивность и избежать прокрастинации.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>
+Популярные методики
+</h2>
+
+<div class="cards">
+
+<div class="method-card">
+
+<h3>Pomodoro</h3>
+
+<p>
+
+Метод Pomodoro предполагает работу короткими интервалами
+по 25 минут с обязательными 5-минутными перерывами.
+Помогает поддерживать концентрацию и снижает усталость.
+
+</p>
+
+</div>
+
+<div class="method-card">
+
+<h3>GTD</h3>
+
+<p>
+
+Getting Things Done — система планирования,
+основанная на ведении списков задач и освобождении памяти
+от лишней информации.
+
+</p>
+
+</div>
+
+<div class="method-card">
+
+<h3>Правило 80/20</h3>
+
+<p>
+
+Принцип Парето утверждает, что 80% результата
+достигается благодаря 20% наиболее важных действий.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>
+Мотивационная цитата
+</h2>
+
+<button id="loadQuote">
+
+Загрузить цитату
+
+</button>
+
+<div id="quoteBox"
+class="quote">
+
+Нажмите кнопку для загрузки цитаты
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>
+Полезные книги
+</h2>
+
+<div class="resource">
+
+📖 «7 навыков высокоэффективных людей» —
+Стивен Кови
+
+</div>
+
+<div class="resource">
+
+📖 «Съешьте лягушку!» —
+Брайан Трейси
+
+</div>
+
+<div class="resource">
+
+📖 «Getting Things Done» —
+Дэвид Аллен
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>
+Видео и статьи
+</h2>
+
+<div class="resource">
+
+🎥 Видео: Основы тайм-менеджмента
+
+</div>
+
+<div class="resource">
+
+🎥 Видео: Как победить прокрастинацию
+
+</div>
+
+<div class="resource">
+
+📄 Статья: Планирование учебного дня
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>
+Полезные сервисы
+</h2>
+
+<div class="resource">
+
+✔ Google Calendar
+
+</div>
+
+<div class="resource">
+
+✔ Trello
+
+</div>
+
+<div class="resource">
+
+✔ Notion
+
+</div>
+
+<div class="resource">
+
+✔ Todoist
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+ TimeMaster
+
+</footer>
+
+<script src="tips.js"></script>
+
+</body>
+
+</html>

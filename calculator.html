@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TimeMaster | Калькулятор продуктивности</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#fff0f5;
+color:#444;
+}
+
+header{
+background:#ffb6d9;
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:white;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+margin:10px;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#ff4fa0;
+}
+
+.container{
+width:90%;
+max-width:1000px;
+margin:30px auto;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:0 3px 12px rgba(0,0,0,0.1);
+margin-bottom:20px;
+}
+
+.card h2{
+color:#ff4fa0;
+margin-bottom:15px;
+}
+
+input{
+width:100%;
+padding:12px;
+margin-top:10px;
+margin-bottom:10px;
+border:2px solid #ffb6d9;
+border-radius:10px;
+}
+
+button{
+padding:12px 20px;
+border:none;
+border-radius:10px;
+background:#ff8fc7;
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#ff4fa0;
+}
+
+.progress{
+width:100%;
+height:35px;
+background:#ffe4ef;
+border-radius:30px;
+overflow:hidden;
+margin-top:20px;
+}
+
+.progress-bar{
+height:100%;
+width:0%;
+background:#ff4fa0;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-weight:bold;
+transition:1s;
+}
+
+#result{
+margin-top:20px;
+font-size:20px;
+font-weight:bold;
+text-align:center;
+}
+
+footer{
+background:#ffb6d9;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+TimeMaster
+</div>
+
+<nav>
+
+<a href="index.html">Главная</a>
+
+<a href="planner.html">Планировщик</a>
+
+<a href="calculator.html">Продуктивность</a>
+
+<a href="pomodoro.html">Pomodoro</a>
+
+<a href="tips.html">Рекомендации</a>
+
+<a href="contact.html">Контакты</a>
+
+</nav>
+
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h1>
+Калькулятор продуктивности
+</h1>
+
+<p>
+Введите количество часов за день.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Учёба</h2>
+
+<input
+type="number"
+id="studyHours"
+placeholder="Часы учёбы">
+
+<h2>Домашние дела</h2>
+
+<input
+type="number"
+id="workHours"
+placeholder="Часы домашних дел">
+
+<h2>Отдых</h2>
+
+<input
+type="number"
+id="restHours"
+placeholder="Часы отдыха">
+
+<h2>Развлечения</h2>
+
+<input
+type="number"
+id="funHours"
+placeholder="Часы развлечений">
+
+<button id="calculateBtn">
+Рассчитать продуктивность
+</button>
+
+<div id="result"></div>
+
+<div class="progress">
+
+<div
+class="progress-bar"
+id="progressBar">
+0%
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+TimeMaster
+
+</footer>
+
+<script src="calculator.js"></script>
+
+</body>
+
+</html>
